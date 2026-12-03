@@ -17,43 +17,46 @@ body {
 
 .bold {
   font-weight: 700;
-  font-size: 20px;
+  font-size: 19px;
   text-transform: uppercase;
 }
 
 .semi-bold {
-  font-weight: 500;
-  font-size: 16px;
+  font-weight: 600;
+  font-size: 15px;
+  color: #222222;
 }
 
 .resume {
-  width: 800px;
+  width: 820px;
   height: auto;
   display: flex;
-  margin: 50px auto;
+  margin: 40px auto;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
 }
 
 .resume .resume_left {
-  width: 280px;
+  width: 290px;
   background: #0407a1;
 }
 
 .resume .resume_left .resume_profile {
   width: 100%;
-  height: 280px;
+  height: 200px;
 }
 
 .resume .resume_left .resume_profile img {
   width: 100%;
   height: 100%;
+  object-fit: cover;
 }
 
 .resume .resume_left .resume_content {
-  padding: 0 25px;
+  padding: 0 22px;
 }
 
 .resume .title {
-  margin-bottom: 20px;
+  margin-bottom: 16px;
 }
 
 .resume .resume_left .bold {
@@ -62,10 +65,11 @@ body {
 
 .resume .resume_left .regular {
   color: #b1eaff;
+  margin-top: 4px;
 }
 
 .resume .resume_item {
-  padding: 25px 0;
+  padding: 22px 0;
   border-bottom: 2px solid #b1eaff;
 }
 
@@ -76,7 +80,7 @@ body {
 
 .resume .resume_left ul li {
   display: flex;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
   align-items: center;
 }
 
@@ -85,18 +89,18 @@ body {
 }
 
 .resume .resume_left ul li .icon {
-  width: 35px;
-  height: 35px;
+  width: 34px;
+  height: 34px;
+  min-width: 34px;
   background: #fff;
   color: #0bb5f4;
   border-radius: 50%;
-  margin-right: 15px;
-  font-size: 16px;
+  margin-right: 12px;
+  font-size: 15px;
   position: relative;
 }
 
-.resume .icon i,
-.resume .resume_right .resume_hobby ul li i {
+.resume .icon i {
   position: absolute;
   top: 50%;
   left: 50%;
@@ -105,6 +109,18 @@ body {
 
 .resume .resume_left ul li .data {
   color: #b1eaff;
+  font-size: 13px;
+  word-break: break-word;
+}
+
+.resume .resume_left ul li .data a {
+  color: #b1eaff;
+  text-decoration: none;
+}
+
+.resume .resume_left ul li .data a:hover {
+  text-decoration: underline;
+  color: #ffffff;
 }
 
 .resume .resume_left .resume_skills ul li {
@@ -116,19 +132,23 @@ body {
 }
 
 .resume .resume_left .resume_skills ul li .skill_name {
-  width: 25%;
+  width: 36%;
+  font-size: 12px;
 }
 
 .resume .resume_left .resume_skills ul li .skill_progress {
-  width: 60%;
-  margin: 0 5px;
-  height: 5px;
+  width: 48%;
+  margin: 0 6px;
+  height: 6px;
   background: #009fd9;
   position: relative;
+  border-radius: 3px;
 }
 
 .resume .resume_left .resume_skills ul li .skill_per {
-  width: 15%;
+  width: 16%;
+  font-size: 12px;
+  text-align: right;
 }
 
 .resume .resume_left .resume_skills ul li .skill_progress span {
@@ -137,17 +157,18 @@ body {
   left: 0;
   height: 100%;
   background: #fff;
+  border-radius: 3px;
 }
 
 .resume .resume_left .resume_social .semi-bold {
   color: #fff;
-  margin-bottom: 3px;
+  margin-bottom: 2px;
 }
 
 .resume .resume_right {
-  width: 520px;
+  width: 530px;
   background: #fff;
-  padding: 25px;
+  padding: 25px 30px;
 }
 
 .resume .resume_right .bold {
@@ -156,7 +177,7 @@ body {
 
 .resume .resume_right .resume_work ul,
 .resume .resume_right .resume_education ul {
-  padding-left: 40px;
+  padding-left: 30px;
   overflow: hidden;
 }
 
@@ -165,13 +186,14 @@ body {
 }
 
 .resume .resume_right ul li .date {
-  font-size: 16px;
-  font-weight: 500;
-  margin-bottom: 15px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #0407a1;
+  margin-bottom: 4px;
 }
 
 .resume .resume_right ul li .info {
-  margin-bottom: 20px;
+  margin-bottom: 18px;
 }
 
 .resume .resume_right ul li:last-child .info {
@@ -182,23 +204,45 @@ body {
 .resume .resume_right .resume_education ul li:before {
   content: "";
   position: absolute;
-  top: 5px;
-  left: -25px;
-  width: 6px;
-  height: 6px;
+  top: 6px;
+  left: -22px;
+  width: 7px;
+  height: 7px;
   border-radius: 50%;
   border: 2px solid #0bb5f4;
+  background: #fff;
 }
 
 .resume .resume_right .resume_work ul li:after,
 .resume .resume_right .resume_education ul li:after {
   content: "";
   position: absolute;
-  top: 14px;
-  left: -21px;
+  top: 16px;
+  left: -18px;
   width: 2px;
-  height: 115px;
+  height: 100%;
   background: #0bb5f4;
 }
 
+.resume .resume_right .resume_work ul li:last-child:after,
+.resume .resume_right .resume_education ul li:last-child:after {
+  display: none;
+}
 
+.project_link {
+  display: inline-block;
+  margin-top: 6px;
+  color: #0bb5f4;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.project_link:hover {
+  text-decoration: underline;
+}
+
+.resume .resume_right .resume_hobby ul {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
